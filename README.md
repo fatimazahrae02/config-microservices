@@ -30,8 +30,31 @@ Il inclut plusieurs services indépendants communiquant entre eux via **Eureka D
 | H2 Database | Base de données en mémoire |
 | Maven | Gestionnaire du build |
 
+
+
 ---
 ## 🏗️ Screenshots
+
+![Configserver](screenshots/health.png)
+![Configserver](screenshots/health2.png)
+![Configserver](screenshots/healthcommandes.png)
+
+![eureka](screenshots/eureka.png)
+
+![gestionproduits](screenshots/gestionproduits.png)
+![gestionproduits](screenshots/creerproduit.png)
+![gestionproduits](screenshots/gestionproduitsaprescreation.png)
+![gestionproduits](screenshots/modifierproduit.png)
+![gestionproduits](screenshots/listedescommandes.png)
+![gestionproduits](screenshots/commandepage2.png)
+
+# Realisation
+Realisé par: **LAALIOUI Fatima zahrae**
+
+
+
+
+
 
 
 
